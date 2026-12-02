@@ -1,0 +1,713 @@
+{
+  "categories": [
+    {
+      "id": "all",
+      "name": "Усі ресурси",
+      "icon": "fa-layer-group"
+    },
+    {
+      "id": "dept",
+      "name": "Проєкти ДМВВТ",
+      "icon": "fa-building-columns"
+    },
+    {
+      "id": "state_agencies",
+      "name": "Держустанови та ДП",
+      "icon": "fa-building-shield"
+    },
+    {
+      "id": "seafarer_services",
+      "name": "Послуги для моряків",
+      "icon": "fa-id-card"
+    },
+    {
+      "id": "navigation_safety",
+      "name": "Навігація та Безпека",
+      "icon": "fa-compass"
+    },
+    {
+      "id": "devtools",
+      "name": "DevTools Інструменти",
+      "icon": "fa-code-branch"
+    }
+  ],
+  "projects": [
+    {
+      "id": 0,
+      "title": "ЄІС-Аналітика (Executive BI Hub)",
+      "url": "https://miwt-dmvvt-ua.github.io/NeedsList/",
+      "desc": "Єдиний ситуаційний центр аналітика галузі: консолідація показників усіх 30 систем ДМВВТ з дашбордами для Міністра, Заступника Міністра та Керівника ДМВВТ.",
+      "category": "dept",
+      "color": "#FFC72C",
+      "icon": "fa-chart-pie",
+      "badge": "HUB",
+      "status": "Active",
+      "tags": [
+        "BI",
+        "KPI"
+      ],
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": 1,
+      "title": "NeedsList",
+      "url": "https://miwt-dmvvt-ua.github.io/NeedsList/",
+      "desc": "Система обліку та мапінгу потреб департаменту",
+      "category": "dept",
+      "color": "#0052CC",
+      "icon": "fa-list-check",
+      "badge": "3 нові",
+      "status": "Працює",
+      "tags": [
+        "ДМВВТ",
+        "Мінвідновлення",
+        "NeedsList"
+      ],
+      "contactDept": "Управління портової та морської інфраструктури",
+      "contactPerson": "Відповідальний за реєстр",
+      "contactEmail": "support-needslist@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-00",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": 2,
+      "title": "PortSecurity",
+      "url": "https://miwt-dmvvt-ua.github.io/PortSecurity/",
+      "desc": "Портова безпека та моніторинг інфраструктурної захищеності",
+      "category": "dept",
+      "color": "#10B981",
+      "icon": "fa-shield-halved",
+      "badge": "Захищено",
+      "status": "Працює",
+      "tags": [
+        "ДМВВТ",
+        "Мінвідновлення",
+        "PortSecurity"
+      ],
+      "contactDept": "Управління портової та морської інфраструктури",
+      "contactPerson": "Відповідальний за реєстр",
+      "contactEmail": "support-portsecurity@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-00",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": 3,
+      "title": "Directory",
+      "url": "https://miwt-dmvvt-ua.github.io/Directory/",
+      "desc": "Довідник підприємств, організацій та підрозділів галузі",
+      "category": "dept",
+      "color": "#008080",
+      "icon": "fa-address-book",
+      "badge": "2026",
+      "status": "Працює",
+      "tags": [
+        "ДМВВТ",
+        "Мінвідновлення",
+        "Directory"
+      ],
+      "contactDept": "Управління портової та морської інфраструктури",
+      "contactPerson": "Відповідальний за реєстр",
+      "contactEmail": "support-directory@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-00",
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": 4,
+      "title": "Catalog-UA-MIWT-NPA",
+      "url": "https://miwt-dmvvt-ua.github.io/Catalog-UA-MIWT-NPA/",
+      "desc": "Каталог нормативно-правових актів морської галузі України",
+      "category": "dept",
+      "color": "#D97706",
+      "icon": "fa-scale-balanced",
+      "badge": "5 актів",
+      "status": "Працює",
+      "tags": [
+        "ДМВВТ",
+        "Мінвідновлення",
+        "Catalog-UA-MIWT-NPA"
+      ],
+      "contactDept": "Управління портової та морської інфраструктури",
+      "contactPerson": "Відповідальний за реєстр",
+      "contactEmail": "support-catalog-ua-miwt-npa@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-00",
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": 5,
+      "title": "Ops-Reporting",
+      "url": "https://miwt-dmvvt-ua.github.io/Ops-Reporting/",
+      "desc": "Оперативна звітність та аналітичні зведення підрозділів",
+      "category": "dept",
+      "color": "#DC2626",
+      "icon": "fa-chart-pie",
+      "badge": "Звіт",
+      "status": "Працює",
+      "tags": [
+        "ДМВВТ",
+        "Мінвідновлення",
+        "Ops-Reporting"
+      ],
+      "contactDept": "Управління портової та морської інфраструктури",
+      "contactPerson": "Відповідальний за реєстр",
+      "contactEmail": "support-ops-reporting@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-00",
+      "visible": true,
+      "order": 6
+    },
+    {
+      "id": 6,
+      "title": "Google Apps Script Exec",
+      "url": "https://script.google.com/macros/exec",
+      "desc": "Виконавчий сервіс автоматизованих функцій та скриптів",
+      "category": "dept",
+      "color": "#7C3AED",
+      "icon": "fa-code",
+      "badge": "Active",
+      "status": "Працює",
+      "tags": [
+        "ДМВВТ",
+        "Мінвідновлення",
+        "Google Apps Script Exec"
+      ],
+      "contactDept": "Управління портової та морської інфраструктури",
+      "contactPerson": "Відповідальний за реєстр",
+      "contactEmail": "support-google apps script exec@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-00",
+      "visible": true,
+      "order": 7
+    },
+    {
+      "title": "Адміністрація судноплавства",
+      "url": "https://marad.gov.ua/",
+      "desc": "Державна служба морського і внутрішнього водного транспорту та судноплавства України",
+      "category": "state_agencies",
+      "color": "#0052CC",
+      "icon": "fa-building-columns",
+      "badge": "Державний орган",
+      "status": "Працює",
+      "tags": [
+        "Адміністрація судноплавства",
+        "Орган влади"
+      ],
+      "contactDept": "Прес-служба Адміністрації судноплавства",
+      "contactPerson": "Чергова частина",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380442946015",
+      "visible": true,
+      "id": 7,
+      "order": 8
+    },
+    {
+      "title": "ДП АМПУ",
+      "url": "https://uspa.gov.ua/",
+      "desc": "Адміністрація морських портів України — моніторинг портів та портової інфраструктури",
+      "category": "state_agencies",
+      "color": "#0284C7",
+      "icon": "fa-anchor",
+      "badge": "ДП АМПУ",
+      "status": "Працює",
+      "tags": [
+        "АМПУ",
+        "Порти",
+        "Інфраструктура"
+      ],
+      "contactDept": "Диспетчерський центр ДП АМПУ",
+      "contactPerson": "Головний диспетчер",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380443517300",
+      "visible": true,
+      "id": 8,
+      "order": 9
+    },
+    {
+      "title": "ДУ Держгідрографія",
+      "url": "https://hydro.gov.ua/",
+      "desc": "Навігаційно-гідрографічне забезпечення мореплавства, карти та Повідомлення мореплавцям",
+      "category": "state_agencies",
+      "color": "#0D9488",
+      "icon": "fa-water",
+      "badge": "Гідрографія",
+      "status": "Працює",
+      "tags": [
+        "Держгідрографія",
+        "Навігація",
+        "Картографія"
+      ],
+      "contactDept": "Відділ навігаційного забезпечення",
+      "contactPerson": "Головний гідрограф",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380442966040",
+      "visible": true,
+      "id": 9,
+      "order": 10
+    },
+    {
+      "title": "КП МПРС",
+      "url": "https://mrsc.gov.ua/",
+      "desc": "Морська пошуково-рятувальна служба — цілодобові пошуково-рятувальні операції на морі",
+      "category": "state_agencies",
+      "color": "#DC2626",
+      "icon": "fa-life-ring",
+      "badge": "Рятувальники",
+      "status": "Працює",
+      "tags": [
+        "МПРС",
+        "Рятування"
+      ],
+      "contactDept": "Головний морський рятувально-координаційний центр",
+      "contactPerson": "Оперативний черговий МПРС",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380487776580",
+      "visible": true,
+      "id": 10,
+      "order": 11
+    },
+    {
+      "title": "ДП Укрводшлях / РІС",
+      "url": "https://ukrshlyah.gov.ua/",
+      "desc": "Управління внутрішніми водними шляхами, шлюзами та Річковою інформаційною службою України",
+      "category": "state_agencies",
+      "color": "#2563EB",
+      "icon": "fa-ship",
+      "badge": "Укрводшлях",
+      "status": "Працює",
+      "tags": [
+        "Укрводшлях",
+        "РІС",
+        "Шлюзи",
+        "Дніпро"
+      ],
+      "contactDept": "Диспетчерський центр Річкової інформаційної служби",
+      "contactPerson": "Старший диспетчер РІС",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380444833022",
+      "visible": true,
+      "id": 11,
+      "order": 12
+    },
+    {
+      "title": "ПрАТ УДП",
+      "url": "https://udp.one/",
+      "desc": "Українське Дунайське Пароплавство — національний річково-морський перевізник на Дунаї",
+      "category": "state_agencies",
+      "color": "#0891B2",
+      "icon": "fa-ferry",
+      "badge": "УДП Дунай",
+      "status": "Працює",
+      "tags": [
+        "УДП",
+        "Дунай",
+        "Перевезення"
+      ],
+      "contactDept": "Служба логістики та судноплавства ПрАТ УДП",
+      "contactPerson": "Диспетчерська служба",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380484167000",
+      "visible": true,
+      "id": 12,
+      "order": 13
+    },
+    {
+      "title": "Регістр судноплавства України",
+      "url": "https://ur.ua/",
+      "desc": "Національне класифікаційне товариство — технічний нагляд, класифікація та огляд суден",
+      "category": "state_agencies",
+      "color": "#4F46E5",
+      "icon": "fa-stamp",
+      "badge": "Регістр",
+      "status": "Працює",
+      "tags": [
+        "Регістр",
+        "Класифікація",
+        "Технагляд"
+      ],
+      "contactDept": "Головна інспекція Регістру судноплавства",
+      "contactPerson": "Черговий інспектор",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380443210050",
+      "visible": true,
+      "id": 13,
+      "order": 14
+    },
+    {
+      "title": "Сервісний центр Моррічсервіс",
+      "url": "https://morrichservice.in.ua/",
+      "desc": "Оформлення робочих документів моряків, кваліфікаційних іспитів CES-test та паспорта моряка",
+      "category": "seafarer_services",
+      "color": "#7C3AED",
+      "icon": "fa-user-tie",
+      "badge": "Моррічсервіс",
+      "status": "Працює",
+      "tags": [
+        "Моррічсервіс",
+        "Моряки",
+        "Документи",
+        "CES-test"
+      ],
+      "contactDept": "Центральний офіс ДП Моррічсервіс",
+      "contactPerson": "Колл-центр підтримки моряків",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380442225000",
+      "visible": true,
+      "id": 14,
+      "order": 15
+    },
+    {
+      "title": "Електронний кабінет моряка (e-Seafarer)",
+      "url": "https://seafarer.marad.gov.ua/",
+      "desc": "Державна кваліфікаційна комісія моряків — перевірка легітимності документів та онлайн-запис",
+      "category": "seafarer_services",
+      "color": "#2563EB",
+      "icon": "fa-id-card",
+      "badge": "e-Seafarers",
+      "status": "Працює",
+      "tags": [
+        "e-Seafarers",
+        "Кабінет моряка",
+        "ДККМ"
+      ],
+      "contactDept": "Державна кваліфікаційна комісія моряків",
+      "contactPerson": "Адміністратор порталу e-Seafarers",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380442946020",
+      "visible": true,
+      "id": 15,
+      "order": 16
+    },
+    {
+      "title": "Державний судновий реєстр України",
+      "url": "https://marad.gov.ua/ua/services/derzhavnij-sudnovij-rejestr-ukrayini",
+      "desc": "Державна реєстрація суден під Прапором України, видача суднових свідотств та Суднова книга",
+      "category": "seafarer_services",
+      "color": "#D97706",
+      "icon": "fa-book-bookmark",
+      "badge": "Судновий реєстр",
+      "status": "Працює",
+      "tags": [
+        "Судновий реєстр",
+        "Прапор України",
+        "Суднова книга"
+      ],
+      "contactDept": "Управління реєстрації суден Адміністрації судноплавства",
+      "contactPerson": "Головний реєстратор",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380442946025",
+      "visible": true,
+      "id": 16,
+      "order": 17
+    },
+    {
+      "title": "Мінрозвитку (Офіційний портал)",
+      "url": "https://mininfra.gov.ua/",
+      "desc": "Міністерство розвитку громад, територій та інфраструктури України — офіційні новини та нормативна база",
+      "category": "navigation_safety",
+      "color": "#002B49",
+      "icon": "fa-building-flag",
+      "badge": "Міністерство",
+      "status": "Працює",
+      "tags": [
+        "Мінвідновлення",
+        "Міністерство",
+        "Офіційно"
+      ],
+      "contactDept": "Прес-служба Мінрозвитку",
+      "contactPerson": "Прес-секретар",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380443514001",
+      "visible": true,
+      "id": 17,
+      "order": 18
+    },
+    {
+      "title": "Асоціація Укрпорт",
+      "url": "https://ukrport.org.ua/",
+      "desc": "Асоціація портів України — професійна консолідація портової спільноти та експертна аналітика",
+      "category": "navigation_safety",
+      "color": "#059669",
+      "icon": "fa-users-line",
+      "badge": "Укрпорт",
+      "status": "Працює",
+      "tags": [
+        "Укрпорт",
+        "Асоціація",
+        "Портовики"
+      ],
+      "contactDept": "Виконавча дирекція Асоціації Укрпорт",
+      "contactPerson": "Секретаріат",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "+380487281200",
+      "visible": true,
+      "id": 18,
+      "order": 19
+    },
+    {
+      "title": "MarineTraffic (Чорноморський регіон)",
+      "url": "https://www.marinetraffic.com/en/ais/home/centerx:30.7/centery:46.5/zoom:8",
+      "desc": "Глобальний міжнародний трекер судноплавства — картографія та параметри суден",
+      "category": "navigation_safety",
+      "color": "#2563EB",
+      "icon": "fa-satellite-dish",
+      "badge": "AIS Global",
+      "status": "Працює",
+      "tags": [
+        "AIS",
+        "MarineTraffic",
+        "Чорне море"
+      ],
+      "contactDept": "Диспетчерський моніторинг",
+      "contactPerson": "Служба моніторингу",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "Онлайн-сервіс",
+      "visible": true,
+      "id": 19,
+      "order": 20
+    },
+    {
+      "title": "VesselFinder (Дунайський басейн)",
+      "url": "https://www.vesselfinder.com/",
+      "desc": "Міжнародна система відстеження завантаження та руху суден на Дунаї та в гирлі Бистре",
+      "category": "navigation_safety",
+      "color": "#0891B2",
+      "icon": "fa-route",
+      "badge": "VesselFinder",
+      "status": "Працює",
+      "tags": [
+        "VesselFinder",
+        "Дунай",
+        "Трекінг"
+      ],
+      "contactDept": "Служба навігаційного спостереження",
+      "contactPerson": "Оператор судноводіння",
+      "contactEmail": "info@dmvvt.gov.ua",
+      "contactPhone": "Онлайн-сервіс",
+      "visible": true,
+      "id": 20,
+      "order": 21
+    },
+    {
+      "id": 21,
+      "title": "Ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "desc": "Запобігання генерації зайвого коду AI-агентами",
+      "category": "devtools",
+      "color": "#C026D3",
+      "icon": "fa-scissors",
+      "badge": "AI",
+      "status": "Працює",
+      "tags": [
+        "DevTools",
+        "IT-Інструмент",
+        "Розробка"
+      ],
+      "contactDept": "Центр цифрових систем та супроводу IT",
+      "contactPerson": "IT Адміністратор",
+      "contactEmail": "devtools@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-99",
+      "visible": false,
+      "order": 22
+    },
+    {
+      "id": 22,
+      "title": "Hallmark",
+      "url": "https://github.com/nutlope/hallmark",
+      "desc": "Створення якісних UI без стандартних AI-шаблонів",
+      "category": "devtools",
+      "color": "#0052CC",
+      "icon": "fa-paint-brush",
+      "badge": "UI",
+      "status": "Працює",
+      "tags": [
+        "DevTools",
+        "IT-Інструмент",
+        "Розробка"
+      ],
+      "contactDept": "Центр цифрових систем та супроводу IT",
+      "contactPerson": "IT Адміністратор",
+      "contactEmail": "devtools@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-99",
+      "visible": false,
+      "order": 23
+    },
+    {
+      "id": 23,
+      "title": "Last30Days",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "desc": "Аналітика трендів розробки з Reddit, X та YouTube за 30 днів",
+      "category": "devtools",
+      "color": "#F59E0B",
+      "icon": "fa-arrow-trend-up",
+      "badge": "30D",
+      "status": "Працює",
+      "tags": [
+        "DevTools",
+        "IT-Інструмент",
+        "Розробка"
+      ],
+      "contactDept": "Центр цифрових систем та супроводу IT",
+      "contactPerson": "IT Адміністратор",
+      "contactEmail": "devtools@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-99",
+      "visible": false,
+      "order": 24
+    },
+    {
+      "id": 24,
+      "title": "Humanizer",
+      "url": "https://github.com/blader/humanizer",
+      "desc": "Очищення текстів та коментарів від штампів штучного інтелекту",
+      "category": "devtools",
+      "color": "#7C3AED",
+      "icon": "fa-user-check",
+      "badge": "Text",
+      "status": "Працює",
+      "tags": [
+        "DevTools",
+        "IT-Інструмент",
+        "Розробка"
+      ],
+      "contactDept": "Центр цифрових систем та супроводу IT",
+      "contactPerson": "IT Адміністратор",
+      "contactEmail": "devtools@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-99",
+      "visible": false,
+      "order": 25
+    },
+    {
+      "id": 25,
+      "title": "Impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "desc": "Комплексний UX/UI аудит та виправлення помилок верстки",
+      "category": "devtools",
+      "color": "#10B981",
+      "icon": "fa-wand-magic-sparkles",
+      "badge": "Audit",
+      "status": "Працює",
+      "tags": [
+        "DevTools",
+        "IT-Інструмент",
+        "Розробка"
+      ],
+      "contactDept": "Центр цифрових систем та супроводу IT",
+      "contactPerson": "IT Адміністратор",
+      "contactEmail": "devtools@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-99",
+      "visible": false,
+      "order": 26
+    },
+    {
+      "id": 26,
+      "title": "REA",
+      "url": "https://github.com/morluto/rea",
+      "desc": "Зворотний інжиніринг та аналіз програмного забезпечення",
+      "category": "devtools",
+      "color": "#DC2626",
+      "icon": "fa-shield",
+      "badge": "Sec",
+      "status": "Працює",
+      "tags": [
+        "DevTools",
+        "IT-Інструмент",
+        "Розробка"
+      ],
+      "contactDept": "Центр цифрових систем та супроводу IT",
+      "contactPerson": "IT Адміністратор",
+      "contactEmail": "devtools@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-99",
+      "visible": false,
+      "order": 27
+    },
+    {
+      "id": 27,
+      "title": "Graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "desc": "Побудова графа знань та системних зв'язків з коду проєкту",
+      "category": "devtools",
+      "color": "#008080",
+      "icon": "fa-diagram-project",
+      "badge": "Graph",
+      "status": "Працює",
+      "tags": [
+        "DevTools",
+        "IT-Інструмент",
+        "Розробка"
+      ],
+      "contactDept": "Центр цифрових систем та супроводу IT",
+      "contactPerson": "IT Адміністратор",
+      "contactEmail": "devtools@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-99",
+      "visible": false,
+      "order": 28
+    },
+    {
+      "id": 28,
+      "title": "Taste",
+      "url": "https://github.com/senlindesign/taste-skill",
+      "desc": "Аналіз веб-дизайну, стилів, сіток та типографіки сайтів",
+      "category": "devtools",
+      "color": "#06B6D4",
+      "icon": "fa-eye",
+      "badge": "Design",
+      "status": "Працює",
+      "tags": [
+        "DevTools",
+        "IT-Інструмент",
+        "Розробка"
+      ],
+      "contactDept": "Центр цифрових систем та супроводу IT",
+      "contactPerson": "IT Адміністратор",
+      "contactEmail": "devtools@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-99",
+      "visible": false,
+      "order": 29
+    },
+    {
+      "id": 29,
+      "title": "Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "desc": "Потужний фреймворк для автоматизованого веб-скрейпінгу даних",
+      "category": "devtools",
+      "color": "#4F46E5",
+      "icon": "fa-spider",
+      "badge": "Scrap",
+      "status": "Працює",
+      "tags": [
+        "DevTools",
+        "IT-Інструмент",
+        "Розробка"
+      ],
+      "contactDept": "Центр цифрових систем та супроводу IT",
+      "contactPerson": "IT Адміністратор",
+      "contactEmail": "devtools@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-99",
+      "visible": false,
+      "order": 30
+    },
+    {
+      "id": 30,
+      "title": "Diagram Design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "desc": "Генерація 45 типів системних діаграм, схем та візуалізацій",
+      "category": "devtools",
+      "color": "#F59E0B",
+      "icon": "fa-sitemap",
+      "badge": "45 Diagrams",
+      "status": "Працює",
+      "tags": [
+        "DevTools",
+        "IT-Інструмент",
+        "Розробка"
+      ],
+      "contactDept": "Центр цифрових систем та супроводу IT",
+      "contactPerson": "IT Адміністратор",
+      "contactEmail": "devtools@dmvvt.gov.ua",
+      "contactPhone": "+380 (44) 351-40-99",
+      "visible": false,
+      "order": 31
+    }
+  ]
+}
